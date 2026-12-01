@@ -2,7 +2,7 @@
   "source": "U.S. DOT Bureau of Transportation Statistics",
   "dataset": "Marketing Carrier On-Time Performance (Beginning January 2018)",
   "source_url": "https://www.transtats.bts.gov/Tables.asp?QO_VQ=EFD&QO_anzr=Nv4yv0r",
-  "generated_at": "2026-11-23T22:43:33+00:00",
+  "generated_at": "2026-12-01T00:08:24+00:00",
   "coverage_start": "2023-10",
   "coverage_end": "2026-09",
   "months_loaded": [
