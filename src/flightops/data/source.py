@@ -12,7 +12,7 @@ import requests
 
 from flightops.config import BTS_FILE_TEMPLATE, BTS_PREZIP_URL
 
-USER_AGENT = "flightops-intelligence/1.0 (+https://github.com/jameskbb/airline-ops)"
+USER_AGENT = "flightops-intelligence/1.0 (+https://github.com/jameskrape/airline-ops)"
 _FILE_RE = re.compile(
     r"On_Time_Marketing_Carrier_On_Time_Performance_Beginning_January_2018_(\d{4})_(\d{1,2})\.zip",
     re.IGNORECASE,

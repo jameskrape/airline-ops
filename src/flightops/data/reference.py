@@ -75,7 +75,7 @@ def download_master_coordinate(dest: Path, timeout: int = 180, attempts: int = 4
 
 def _download_master_coordinate_once(dest: Path, timeout: int) -> Path:
     session = requests.Session()
-    session.headers["User-Agent"] = "flightops-intelligence/1.0 (+https://github.com/jameskbb/airline-ops)"
+    session.headers["User-Agent"] = "flightops-intelligence/1.0 (+https://github.com/jameskrape/airline-ops)"
     page = session.get(BTS_MASTER_COORD_URL, timeout=timeout)
     page.raise_for_status()
 

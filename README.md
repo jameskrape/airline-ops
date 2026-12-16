@@ -3,9 +3,9 @@
 ![FlightOps Intelligence: operational insight from public aviation data](docs/images/readme-title-flightops-intelligence.png)
 
 <p align="center">
-  <a href="https://github.com/jameskbb/airline-ops/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/jameskbb/airline-ops/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI"></a>
+  <a href="https://github.com/jameskrape/airline-ops/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/jameskrape/airline-ops/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge"></a>
-  <a href="pyproject.toml"><img alt="Python" src="https://img.shields.io/badge/dynamic/toml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjameskbb%2Fairline-ops%2Fmain%2Fpyproject.toml&query=%24.project%5B%27requires-python%27%5D&label=Python&style=for-the-badge&logo=python&logoColor=white&color=3776AB"></a>
+  <a href="pyproject.toml"><img alt="Python" src="https://img.shields.io/badge/dynamic/toml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjameskrape%2Fairline-ops%2Fmain%2Fpyproject.toml&query=%24.project%5B%27requires-python%27%5D&label=Python&style=for-the-badge&logo=python&logoColor=white&color=3776AB"></a>
   <a href="pyproject.toml"><img alt="DuckDB" src="https://img.shields.io/badge/DuckDB-query%20engine-FFD500?style=for-the-badge&logo=duckdb&logoColor=black"></a>
   <a href="https://airline-ops.streamlit.app/"><img alt="Live app" src="https://img.shields.io/badge/Live-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"></a>
 </p>
@@ -225,7 +225,7 @@ BTS data is a public-domain work of the U.S. Government.
 Requires Python 3.11 or newer.
 
 ```bash
-git clone https://github.com/jameskbb/airline-ops.git
+git clone https://github.com/jameskrape/airline-ops.git
 cd airline-ops
 python -m venv .venv
 source .venv/bin/activate

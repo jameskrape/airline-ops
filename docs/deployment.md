@@ -6,7 +6,7 @@ The live demo is at **https://airline-ops.streamlit.app/**, hosted on Streamlit 
 
 | Setting | Value |
 | --- | --- |
-| Repository | `jameskbb/airline-ops` |
+| Repository | `jameskrape/airline-ops` |
 | Branch | `main` |
 | Main file | `app.py` |
 | Python (Advanced settings) | 3.12 |
