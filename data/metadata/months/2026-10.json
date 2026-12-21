@@ -1,0 +1,38 @@
+{
+  "month": "2026-10",
+  "source_file": "On_Time_Marketing_Carrier_On_Time_Performance_Beginning_January_2018_2026_10.zip",
+  "source_bytes": 37396439,
+  "raw_rows": 686950,
+  "duplicate_rows": 0,
+  "invalid_date_rows": 0,
+  "out_of_month_rows": 0,
+  "invalid_airport_rows": 0,
+  "loaded_rows": 686950,
+  "cancelled": 3344,
+  "diverted": 1300,
+  "invalid_dep_hour": 0,
+  "null_arr_flag_completed": 0,
+  "null_taxi_out_departed": 0,
+  "cancelled_without_code": 0,
+  "cause_rows": 134092,
+  "cause_reconciled_rows": 134072,
+  "carriers": {
+    "AA": 184717,
+    "DL": 144313,
+    "UA": 138363,
+    "WN": 124592,
+    "AS": 44187,
+    "B6": 20962,
+    "F9": 18676,
+    "G4": 11140
+  },
+  "unexpected_carriers": {},
+  "extra_columns": [],
+  "table_rows": {
+    "fact_origin_daily": 33544,
+    "fact_route_monthly": 8404,
+    "fact_origin_hourly": 10638,
+    "fact_route_profile": 75425
+  },
+  "processed_at": "2026-12-21T20:18:43+00:00"
+}

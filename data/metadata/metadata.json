@@ -2,11 +2,10 @@
   "source": "U.S. DOT Bureau of Transportation Statistics",
   "dataset": "Marketing Carrier On-Time Performance (Beginning January 2018)",
   "source_url": "https://www.transtats.bts.gov/Tables.asp?QO_VQ=EFD&QO_anzr=Nv4yv0r",
-  "generated_at": "2026-12-01T00:08:24+00:00",
-  "coverage_start": "2023-10",
-  "coverage_end": "2026-09",
+  "generated_at": "2026-12-21T20:18:47+00:00",
+  "coverage_start": "2023-11",
+  "coverage_end": "2026-10",
   "months_loaded": [
-    "2023-10",
     "2023-11",
     "2023-12",
     "2024-01",
@@ -41,26 +40,27 @@
     "2026-06",
     "2026-07",
     "2026-08",
-    "2026-09"
+    "2026-09",
+    "2026-10"
   ],
   "months_requested_missing": [],
-  "latest_published_month": "2026-09",
-  "raw_rows_processed": 22983209,
-  "flights_loaded": 22983209,
+  "latest_published_month": "2026-10",
+  "raw_rows_processed": 23034621,
+  "flights_loaded": 23034621,
   "table_rows": {
-    "fact_origin_daily": 1237388,
-    "fact_route_monthly": 317609,
-    "fact_origin_hourly": 388558,
-    "fact_route_profile": 2670644
+    "fact_origin_daily": 1235686,
+    "fact_route_monthly": 317677,
+    "fact_origin_hourly": 388592,
+    "fact_route_profile": 2675895
   },
   "table_bytes": {
-    "fact_origin_daily": 18798251,
-    "fact_route_monthly": 12089873,
-    "fact_origin_hourly": 8087069,
-    "fact_route_profile": 11876536
+    "fact_origin_daily": 18821734,
+    "fact_route_monthly": 12099418,
+    "fact_origin_hourly": 8102325,
+    "fact_route_profile": 11914904
   },
   "dimensions": {
-    "dim_airport": 373,
+    "dim_airport": 374,
     "dim_airport_missing_coordinates": 0
   }
 }
