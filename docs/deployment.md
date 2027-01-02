@@ -18,7 +18,7 @@ versions the test suite passes with. `app.py` adds `src/` to `sys.path`, so the 
 step. When you change a dependency, update the floor in `pyproject.toml` and the pin in `requirements.txt` together,
 and run the tests before pushing.
 
-Python 3.14 matches CI; any version from 3.11 up satisfies `requires-python`. Community Cloud sets the Python version
+Python 3.14 matches CI; the pins in `requirements.txt` need 3.12 or newer. Community Cloud sets the Python version
 when an app is created; changing it later means deleting the app and deploying it again with the same URL.
 
 The optional Anthropic narrator stays off unless `FLIGHTOPS_BRIEF_PROVIDER=anthropic` and `ANTHROPIC_API_KEY` are set,
@@ -27,7 +27,7 @@ brief.
 
 ## How updates reach the live app
 
-- **Every push to `main` reaches the app.** Community Cloud watches the branch and pulls each new commit into the
+- **Every push to `main` should reach the app.** Community Cloud watches the branch and pulls each new commit into the
   running app within a few minutes. A change to `requirements.txt` reinstalls dependencies and restarts the process;
   other pushes do not restart it. If the live app still runs the old versions after a dependency change, reboot it by
   hand from [share.streamlit.io](https://share.streamlit.io/). To confirm what is live, open the app while signed in
