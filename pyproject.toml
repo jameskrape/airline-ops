@@ -4,7 +4,7 @@ version = "1.0.0"
 description = "U.S. airline operations and network performance intelligence built on BTS on-time data"
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "MIT" }
+license = "MIT"
 dependencies = [
     "streamlit>=1.66",
     "duckdb>=1.3",

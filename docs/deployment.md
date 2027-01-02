@@ -9,7 +9,7 @@ The live demo is at **https://airline-ops.streamlit.app/**, hosted on Streamlit 
 | Repository | `jameskrape/airline-ops` |
 | Branch | `main` |
 | Main file | `app.py` |
-| Python (Advanced settings) | 3.12 |
+| Python (Advanced settings) | 3.14 |
 | Secrets | None required |
 
 Community Cloud installs from the first dependency file it finds, in the order `uv.lock`, `Pipfile`,
@@ -18,7 +18,7 @@ versions the test suite passes with. `app.py` adds `src/` to `sys.path`, so the 
 step. When you change a dependency, update the floor in `pyproject.toml` and the pin in `requirements.txt` together,
 and run the tests before pushing.
 
-Python 3.12 matches CI; any version from 3.11 up satisfies `requires-python`. Community Cloud sets the Python version
+Python 3.14 matches CI; any version from 3.11 up satisfies `requires-python`. Community Cloud sets the Python version
 when an app is created; changing it later means deleting the app and deploying it again with the same URL.
 
 The optional Anthropic narrator stays off unless `FLIGHTOPS_BRIEF_PROVIDER=anthropic` and `ANTHROPIC_API_KEY` are set,
@@ -29,7 +29,11 @@ brief.
 
 - **Every push to `main` reaches the app.** Community Cloud watches the branch and pulls each new commit into the
   running app within a few minutes. A change to `requirements.txt` reinstalls dependencies and restarts the process;
-  other pushes do not restart it.
+  other pushes do not restart it. If the live app still runs the old versions after a dependency change, reboot it by
+  hand from [share.streamlit.io](https://share.streamlit.io/). To confirm what is live, open the app while signed in
+  as its owner, choose **Manage app** and read the newest install in the log: it lists the Python version and each
+  installed package version, which should match `requirements.txt`. If pushes never reach the app, deleting it and
+  deploying it again from the repository's current name should restore automatic updates (untested).
 - **Data refreshes deploy themselves.** The [refresh workflow](../.github/workflows/refresh-data.yml) runs every
   Monday at 11:17 UTC (and on demand), tests the new data and pushes a `data: refresh BTS on-time data through
   YYYY-MM` commit straight to `main` when BTS has published a new month. That push redeploys the app. Because
