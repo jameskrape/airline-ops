@@ -41,6 +41,7 @@ streamlit run app.py
 Checks (the same as CI):
 
 ```bash
+python -m pip install --dry-run -r requirements.txt
 python -m ruff check src tests scripts app.py
 python -m pytest -q
 python -c "from flightops.data.pipeline import reconcile; print(len(reconcile()), 'months reconciled')"
