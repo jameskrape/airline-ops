@@ -16,7 +16,7 @@ FlightOps Intelligence is an open-source dashboard for understanding how the U.S
 where operational friction is building. It turns official monthly on-time reporting into an explorable view of the
 network, airports, routes, carriers and delay drivers.
 
-The repository includes 36 months of processed data (22,957,747 flights from September 2023 through August 2026), so
+The repository includes 36 months of processed data (23,034,621 flights from November 2023 through October 2026), so
 you can clone it and start exploring immediately. No data download or API key is required.
 
 [![Executive Overview with network KPIs, trends, operational hotspots and a generated operations brief](docs/screenshots/overview.png)](docs/screenshots/overview.png)
@@ -199,7 +199,7 @@ flights with unusualness. The executable rules live in `src/flightops/analytics/
 - **Flights:** U.S. DOT Bureau of Transportation Statistics, *Marketing Carrier On-Time Performance (Beginning January
   2018)*, downloaded from the TranStats PREZIP directory.
 - **Airports:** BTS Aviation Support Tables, *Master Coordinate*, using the latest record for each airport.
-- **Included:** September 2023 through August 2026; 36 months; 22,957,747 flights; 372 airports; 8–10 marketing carriers,
+- **Included:** November 2023 through October 2026; 36 months; 23,034,621 flights; 374 airports; 8–10 marketing carriers,
   depending on month.
 - **Distribution:** About 51 MB of zstd-compressed Parquet is committed to the repository. The lowest stored grain is
   day × marketing carrier × origin; individual flight records are not distributed.
